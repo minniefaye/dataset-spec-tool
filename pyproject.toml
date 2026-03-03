@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataset-spec-tool"
+version = "0.1.0"
+description = "Generate data dictionary/spec tables (CSV/HTML/XLSX) from tabular datasets"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "Alyse Lin" }
+]
+license = { text = "MIT" }
+keywords = ["data-spec", "data-dictionary", "csv", "machine-learning", "data-quality"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent"
+]
+
+[project.scripts]
+dataset-spec = "metabric_spec.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
